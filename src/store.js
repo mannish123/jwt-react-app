@@ -1,11 +1,11 @@
-import { configureStore } from '@reduxjs/toolkit'
-import React from 'react'
-import { addToCart } from './addProductCartSlice'
+import { configureStore } from '@reduxjs/toolkit';
+import addProductReducer  from './addProductCartSlice';
 
-export const store = configureStore({
+const store = configureStore({
   reducer: {
-    addToCart: addToCart,
+    addProduct: addProductReducer,
   },
 });
 
-export default store
+export default store;
+

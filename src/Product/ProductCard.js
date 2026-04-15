@@ -1,17 +1,12 @@
 import { useSelector, useDispatch } from 'react-redux';
-import { addToCart } from '../addProductCartSlice' ;
+import { addToCart } from '../addProductCartSlice';
 
 function ProductCard({ product }) {
-    let cartItems = useSelector(state => state.addToCart.items);
-    alert(`Current Cart Items: ${JSON.stringify(cartItems)}`);
     const dispatch = useDispatch();
+    const cartItems = useSelector((state) => state.addProduct.items);
 
     const handleAddToCart = () => {
-       alert(`Current Cart Items: ${JSON.stringify(cartItems)}`);
-       
        dispatch(addToCart(product));
-
-       alert(`Added ${product.name} to cart!`);
     }
 
   return (

@@ -13,11 +13,9 @@ function Login() {
   const login = async () => {
     localStorage.setItem("token", "");
     try {
-        alert(JSON.stringify(form));
         const res = await API.post("/Auth/Auth", form);
         alert(JSON.stringify(res));
         localStorage.setItem("token", res.data);
-        alert(JSON.stringify(localStorage));
         alert("Login Success");
         navigate("/home");
     } 

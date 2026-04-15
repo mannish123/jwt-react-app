@@ -14,11 +14,18 @@ function ProductList() {
         ]);
     }, []);
 
+    
+    function handleBuyNow() {   
+        alert("Buy Now Clicked");
+    }
     return (
         <div className="product-grid">
         {products.map(item => (
             <ProductCard key={item.id} product={item} />
         ))}
+        <div className="cart-summary">
+            <button className='cart-btn' onClick={handleBuyNow}>Buy Now</button>
+        </div>
         </div>
     );
 }
